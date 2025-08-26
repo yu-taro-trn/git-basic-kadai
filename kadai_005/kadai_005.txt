@@ -1,0 +1,39 @@
+Microsoft Windows [Version 10.0.26100.4946]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\ofyt->cd C:\Users\ofyt-\Desktop\Web学習\05_git
+
+C:\Users\ofyt-\Desktop\Web学習\05_git>mkdir git_challenge
+
+C:\Users\ofyt-\Desktop\Web学習\05_git>cd git_challenge
+
+C:\Users\ofyt-\Desktop\Web学習\05_git\git_challenge>git init
+Initialized empty Git repository in C:/Users/ofyt-/Desktop/Web学習/05_git/git_challenge/.git/
+
+C:\Users\ofyt-\Desktop\Web学習\05_git\git_challenge>git add hello_world.txt
+
+C:\Users\ofyt-\Desktop\Web学習\05_git\git_challenge>git commit -m "hello_world.txtを追加"
+[main (root-commit) d860fd4] hello_world.txtを追加
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello_world.txt
+
+C:\Users\ofyt-\Desktop\Web学習\05_git\git_challenge>git add hello_world.txt
+
+C:\Users\ofyt-\Desktop\Web学習\05_git\git_challenge>git commit -m "日本語訳を追記"
+[main 6128052] 日本語訳を追記
+ 1 file changed, 1 insertion(+)
+
+C:\Users\ofyt-\Desktop\Web学習\05_git\git_challenge>git log
+commit 612805250096b9b811fa4643fb96a3e66d365911 (HEAD -> main)
+Author: yu-taro-trn <yu.arche.gmfn@gmail.com>
+Date:   Tue Aug 26 11:25:11 2025 +0900
+
+    日本語訳を追記
+
+commit d860fd4e8e0359e7b639422b75aa7ab7392ba7a4
+Author: yu-taro-trn <yu.arche.gmfn@gmail.com>
+Date:   Tue Aug 26 11:20:00 2025 +0900
+
+    hello_world.txtを追加
+
+C:\Users\ofyt-\Desktop\Web学習\05_git\git_challenge>
